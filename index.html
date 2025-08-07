@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tailwind CSS bilan sahifa</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+
+  <body class="bg-gray-100">
+    <!--Header section-->
+    <header class="max-w-7xl mx-auto text-white p-8 rounded-md">
+      <div
+        class="max-w-screen-xl mx-auto px-6 flex items-center justify-between relative"
+      >
+        <div class="flex items-center">
+          <img
+            src="./img/logo.svg"
+            alt="SMMFLOW"
+            class="h-8 w-auto transition duration-300 ease-in-out hover:scale-105 hover:drop-shadow-md"
+          />
+        </div>
+
+        <nav
+          class="hidden lg:flex items-center space-x-12 text-[16px] font-bold ml-10"
+        >
+          <a
+            href="#"
+            class="text-gray-900 hover:text-blue-500 relative group transition-all duration-300"
+          >
+            Услуги
+            <span
+              class="absolute left-0 -bottom-1 w-0 h-[2px] bg-blue-500 group-hover:w-full transition-all duration-300"
+            ></span>
+          </a>
+          <a
+            href="#"
+            class="text-gray-900 hover:text-blue-500 relative group transition-all duration-300"
+          >
+            Преимущества
+            <span
+              class="absolute left-0 -bottom-1 w-0 h-[2px] bg-blue-500 group-hover:w-full transition-all duration-300"
+            ></span>
+          </a>
+          <a
+            href="#"
+            class="text-gray-900 hover:text-blue-500 relative group transition-all duration-300"
+          >
+            Отзывы
+            <span
+              class="absolute left-0 -bottom-1 w-0 h-[2px] bg-blue-500 group-hover:w-full transition-all duration-300"
+            ></span>
+          </a>
+        </nav>
+
+        <div class="hidden lg:flex items-center space-x-4 ml-auto">
+          <button
+            class="h-[40px] px-4 border border-gray-300 text-[16px] font-bold text-blue-500 rounded-[6px] transition duration-300 ease-in-out hover:border-blue-500 hover:text-blue-600 hover:scale-105 hover:shadow-md"
+          >
+            Войти
+          </button>
+
+          <button
+            class="h-[40px] px-5 bg-blue-500 text-white text-[16px] font-bold rounded-[6px] transition duration-300 ease-in-out hover:bg-blue-600 hover:scale-105 hover:shadow-lg"
+          >
+            Быстрый заказ
+          </button>
+        </div>
+
+        <button
+          id="menu-toggle"
+          class="lg:hidden ml-auto z-20 focus:outline-none transition duration-300 hover:rotate-6 hover:text-blue-600"
+        >
+          <svg
+            class="w-7 h-7 text-gray-800"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M4 6h16M4 12h16M4 18h16"
+            />
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <!--Hero section-->
+      <div
+        class="max-w-7xl mx-auto p-8 rounded-md bg-gray-100 p-[60px] flex flex-col-reverse md:flex-row justify-between items-center mt-[30px] gap-10"
+      >
+        <div>
+          <h1 class="text-[40px] font-bold">
+            Продвижение во всех <br />
+            соцсетях за пару кликов
+          </h1>
+          <p class="w-[354px] h-[60px] mt-[20px]">
+            Получайте подписчиков, лайки, репосты, просмотры, прослушивания
+            <br />
+            и любую другую активность на свои профили в социальных сетях по
+            <br />
+            самым низким ценами на рынке и в самые быстрые сроки!
+          </p>
+          <button
+            class="w-[240px] h-[60px] bg-blue-500 mt-[150px] rounded-[10px] text-white ga"
+          >
+            Начать продвижение
+          </button>
+        </div>
+        <div class="w-full max-w-[400px] md:max-w-[500px]">
+          <img class="w-[100%]" src="./img/raketa.png" alt="rasm" />
+        </div>
+      </div>
+
+      <!-- Social section -->
+      <div
+        class="max-w-7xl mx-auto bg-[#0058FF] text-white p-6 sm:p-8 rounded-md"
+      >
+        <h1
+          class="text-[28px] sm:text-[36px] font-bold text-center mb-10 sm:mb-12"
+        >
+          Быстрый заказ
+        </h1>
+
+        <!-- Social icons -->
+        <div class="flex flex-wrap justify-center gap-3 mb-10">
+          <div class="flex flex-wrap justify-center gap-3 mb-12">
+            <button
+              class="flex items-center gap-2 bg-white text-black px-3 py-1.5 rounded-md text-sm hover:bg-gray-200 transition"
+            >
+              <img src="./img/insta.svg" alt="Instagram" class="w-5 h-5" />
+              Instagram
+            </button>
+            <button
+              class="flex items-center gap-2 bg-white text-black px-3 py-1.5 rounded-md text-sm hover:bg-gray-200 transition"
+            >
+              <img src="./img/wk.svg" alt="VK" class="w-5 h-5" /> VK
+            </button>
+            <button
+              class="flex items-center gap-2 bg-white text-black px-3 py-1.5 rounded-md text-sm hover:bg-gray-200 transition"
+            >
+              <img src="./img/tik.svg" alt="TikTok" class="w-5 h-5" /> TikTok
+            </button>
+            <button
+              class="flex items-center gap-2 bg-white text-black px-3 py-1.5 rounded-md text-sm hover:bg-gray-200 transition"
+            >
+              <img src="./img/tel.svg" alt="Telegram" class="w-5 h-5" />
+              Telegram
+            </button>
+            <button
+              class="flex items-center gap-2 bg-white text-black px-3 py-1.5 rounded-md text-sm hover:bg-gray-200 transition"
+            >
+              <img src="./img/you.svg" alt="YouTube" class="w-5 h-5" /> YouTube
+            </button>
+            <button
+              class="flex items-center gap-2 bg-white text-black px-3 py-1.5 rounded-md text-sm hover:bg-gray-200 transition"
+            >
+              <img src="./img/face.svg" alt="Facebook" class="w-5 h-5" />
+              Facebook
+            </button>
+            <button
+              class="flex items-center gap-2 bg-white text-black px-3 py-1.5 rounded-md text-sm hover:bg-gray-200 transition"
+            >
+              <img src="./img/tiw.svg" alt="Twitter" class="w-5 h-5" /> Twitter
+            </button>
+            <button
+              class="flex items-center gap-2 bg-white text-black px-3 py-1.5 rounded-md text-sm hover:bg-gray-200 transition"
+            >
+              <img src="./img/twich.svg" alt="Twitch" class="w-5 h-5" /> Twitch
+            </button>
+            <button
+              class="flex items-center gap-2 bg-white text-black px-3 py-1.5 rounded-md text-sm hover:bg-gray-200 transition"
+            >
+              <img src="./img/ru.svg" alt="RuTube" class="w-5 h-5" /> RuTube
+            </button>
+          </div>
+        </div>
+
+        <!-- Cards -->
+        <div
+          class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-5 sm:gap-6 justify-center"
+        >
+          <!-- 10 ta karta -->
+          <div
+            class="bg-white text-black rounded-xl p-5 flex flex-col items-center justify-center text-center hover:bg-gray-100 transition h-[160px]"
+          >
+            <div class="text-4xl mb-3">👤</div>
+            <p class="text-base font-semibold leading-tight">Подписчики</p>
+          </div>
+          <div
+            class="bg-white text-black rounded-xl p-5 flex flex-col items-center justify-center text-center hover:bg-gray-100 transition h-[160px]"
+          >
+            <div class="text-4xl mb-3">❤️</div>
+            <p class="text-base font-semibold leading-tight">Лайки</p>
+          </div>
+          <div
+            class="bg-white text-black rounded-xl p-5 flex flex-col items-center justify-center text-center hover:bg-gray-100 transition h-[160px]"
+          >
+            <div class="text-4xl mb-3">👀</div>
+            <p class="text-base font-semibold leading-tight">Просмотры</p>
+          </div>
+          <div
+            class="bg-white text-black rounded-xl p-5 flex flex-col items-center justify-center text-center hover:bg-gray-100 transition h-[160px]"
+          >
+            <div class="text-4xl mb-3">💬</div>
+            <p class="text-base font-semibold leading-tight">Комментарии</p>
+          </div>
+          <div
+            class="bg-white text-black rounded-xl p-5 flex flex-col items-center justify-center text-center hover:bg-gray-100 transition h-[160px]"
+          >
+            <div class="text-4xl mb-3">📷</div>
+            <p class="text-base font-semibold leading-tight">Просмотры</p>
+          </div>
+          <div
+            class="bg-white text-black rounded-xl p-5 flex flex-col items-center justify-center text-center hover:bg-gray-100 transition h-[160px]"
+          >
+            <div class="text-4xl mb-3">🙋‍♀️</div>
+            <p class="text-base font-semibold leading-tight text-center">
+              Зрители в прямой эфир
+            </p>
+          </div>
+          <div
+            class="bg-white text-black rounded-xl p-5 flex flex-col items-center justify-center text-center hover:bg-gray-100 transition h-[160px]"
+          >
+            <div class="text-4xl mb-3">📈</div>
+            <p class="text-base font-semibold leading-tight">Статистика</p>
+          </div>
+          <div
+            class="bg-white text-black rounded-xl p-5 flex flex-col items-center justify-center text-center hover:bg-gray-100 transition h-[160px]"
+          >
+            <div class="text-4xl mb-3">🎬</div>
+            <p class="text-base font-semibold leading-tight">IGTV</p>
+          </div>
+          <div
+            class="bg-white text-black rounded-xl p-5 flex flex-col items-center justify-center text-center hover:bg-gray-100 transition h-[160px]"
+          >
+            <div class="text-4xl mb-3">💥</div>
+            <p class="text-base font-semibold leading-tight">Reels</p>
+          </div>
+
+          <!-- Bo'sh joy 5-ustun to'ldirish uchun -->
+          <div class="hidden xl:block"></div>
+        </div>
+      </div>
+
+      <!--Otviz section-->
+      <div class="max-w-7xl mx-auto mt-[50px]">
+        <h2 class="text-center font-bold text-[36px] mb-8">Отзывы клиентов</h2>
+        <div
+          class="grid grid-cols-1 sm:grid-cols-1 md:grid-cols-4 gap-4 mt-[60px]"
+        >
+          <div class="bg-white rounded-lg p-4 shadow-sm flex flex-col">
+            <div class="flex items-center mb-2">
+              <img
+                src="./img/Group.svg"
+                alt="rasm"
+                class="w-10 h-10 rounded-full mr-2"
+              />
+              <div>
+                <p class="font-bold text-[15px]">Александр</p>
+                <p class="text-yellow-400 text-xs">★★★★★</p>
+              </div>
+            </div>
+            <p class="text-[15px] text-gray-700 gap-15">
+              SMMFLOW помог мне <br />
+              продвинуть канал на YouTube. Заказывал подписчиков и <br />
+              лайки, все прошло быстро и качественно, всем <br />
+              рекомендую!
+            </p>
+          </div>
+
+          <div class="bg-white rounded-lg p-4 shadow-sm flex flex-col">
+            <div class="flex items-center mb-2">
+              <img
+                src="./img/Group.svg"
+                alt="rasm"
+                class="w-10 h-10 rounded-full mr-2"
+              />
+              <div>
+                <p class="font-bold text-[15px]">Анна</p>
+                <p class="text-yellow-400 text-xs">★★★★★</p>
+              </div>
+            </div>
+            <p class="text-[15px] text-gray-700 gap-15">
+              Я не ожидала, что <br />
+              продвижение в Instagram <br />
+              может быть таким простым. <br />
+              Заказала подписчиков через <br />
+              SMMFLOW и очень довольна <br />
+              результатом.
+            </p>
+          </div>
+
+          <div class="bg-white rounded-lg p-4 shadow-sm flex flex-col">
+            <div class="flex items-center mb-2">
+              <img
+                src="./img/Group.svg"
+                alt="rasm"
+                class="w-10 h-10 rounded-full mr-2"
+              />
+              <div>
+                <p class="font-bold text-[15px]">Дмитрий</p>
+                <p class="text-yellow-400 text-xs">★★★★★</p>
+              </div>
+            </div>
+            <p class="text-[15px] text-gray-700 gap-15">
+              Приобрел подписчиков и <br />
+              лайки на TikTok, результат <br />
+              превзошел все ожидания. <br />
+              Быстро, качественно, <br />
+              оправдало свои деньги. <br />
+              Рекомендую!
+            </p>
+          </div>
+
+          <div class="bg-white rounded-lg p-4 shadow-sm flex flex-col">
+            <div class="flex items-center mb-2">
+              <img
+                src="./img/Group.svg"
+                alt="rasm"
+                class="w-10 h-10 rounded-full mr-2"
+              />
+              <div>
+                <p class="font-bold text-[15px]">Ксения</p>
+                <p class="text-yellow-400 text-xs">★★★★★</p>
+              </div>
+            </div>
+            <p class="text-[15px] text-gray-700 gap-15">
+              Воспользовалась услугами <br />
+              SMMFLOW для продвижения <br />
+              своего TikTok аккаунта, <br />
+              рада результатам, <br />
+              множество новых подписчиков и лайков!
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!--Sikidka section-->
+
+      <div
+        class="bg-[#0057FF] rounded-[40px] p-6 md:p-10 flex flex-col md:flex-row items-center justify-between max-w-6xl mx-auto mt-[100px] text-white"
+      >
+        <div class="text-center md:text-left mb-6 md:mb-0 max-w-md">
+          <h2 class="text-[40px] md:text-3xl font-bold leading-snug">
+            Скидки до 50% <br />
+            в нашем телеграм-канале
+          </h2>
+          <p class="mt-[20px] text-sm md:text-base opacity-80">
+            Раздаем промокоды в Telegram каждую неделю
+          </p>
+          <a
+            href="#"
+            class="mt-[30px] inline-block bg-blue-500 hover:bg-blue-600 text-white font-semibold py-4 px-5 rounded-[6px] transition duration-300"
+          >
+            Получить промокод
+          </a>
+        </div>
+
+        <div class="w-40 md:w-52 lg:w-60">
+          <img src="./img/Saly-2.png" alt="rasm" class="w-full h-auto" />
+        </div>
+      </div>
+    </main>
+
+    <!--Footer section-->
+    <footer class="bg-gray-200 p-[60px] text-sm text-gray-800 mt-[80px]">
+      <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div>
+          <div class="flex items-center space-x-2 mb-2">
+            <img src="./img/logo.svg" alt="rasm" class="w-109px h-24px" />
+          </div>
+          <p class="font-bold mb-4 text-[14px] mt-[22px]">
+            SMMFLOW — сервис, где вы сможете приобрести качественное продвижение
+            в социальных сетях по выгодным ценам.
+          </p>
+          <div class="flex space-x-3">
+            <img src="./img/mir.svg" alt="rasm" class="h-6" />
+            <img src="./img/visa.svg" alt="rasm" class="h-6" />
+            <img src="./img/yu.svg" alt="rasm" class="h-6" />
+            <img src="./img/qi.svg" alt="rasm" class="h-6" />
+          </div>
+        </div>
+
+        <div class="space-y-2 font-bold">
+          <a href="#" class="block hover:underline">Каталог услуг</a>
+          <a href="#" class="block hover:underline">Преимущества</a>
+          <a href="#" class="block hover:underline">Отзывы</a>
+        </div>
+
+        <div class="space-y-2 font-bold">
+          <a href="#" class="block hover:underline"
+            >Политика конфиденциальности</a
+          >
+          <a href="#" class="block hover:underline">Публичная оферта</a>
+          <a href="#" class="block hover:underline"
+            >Пользовательское соглашение</a
+          >
+          <a href="#" class="block hover:underline">Правила сервиса</a>
+          <a href="#" class="block hover:underline">Контакты</a>
+        </div>
+
+        <div>
+          <p class="font-semibold mb-2 font-bold">Нужна помощь?</p>
+          <button
+            class="bg-gray-200 hover:bg-gray-300 text-gray-800 py-1.5 px-4 rounded mb-2 transition"
+          >
+            Онлайн-чат
+          </button>
+          <p class="font-bold">support@smmflow.net</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
